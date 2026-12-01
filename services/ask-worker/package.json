@@ -18,12 +18,12 @@
     "@trackme/db": "workspace:*",
     "drizzle-orm": "^0.45.4",
     "ioredis": "^5.6.0",
-    "openai": "^7.54.0",
+    "openai": "^7.63.0",
     "prom-client": "^15"
   },
   "devDependencies": {
     "@types/node": "^22.13.9",
-    "tsx": "^4.19.3",
+    "tsx": "^4.23.15",
     "typescript": "^5.7.3"
   }
 }
